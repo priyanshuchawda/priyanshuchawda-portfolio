@@ -298,6 +298,16 @@ export default function Home() {
               description="A mix of AI products, developer tooling, automation systems, and low-level experiments. The goal is not staying in one lane. The goal is being dangerous across the stack."
             />
 
+            <div className="flex justify-end">
+              <Link
+                href="/projects"
+                className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--surface)] px-4 py-2 text-sm font-semibold text-[var(--ink)] transition-transform duration-300 ease-out hover:-translate-y-0.5"
+              >
+                Open project archive
+                <span aria-hidden>↗</span>
+              </Link>
+            </div>
+
             <div className="grid gap-6 lg:grid-cols-2 xl:grid-cols-3">
               {featuredProjects.map((project, index) => (
                 <ProjectCard

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { siteConfig } from "@/data/portfolio";
+import { featuredProjects, siteConfig } from "@/data/portfolio";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -10,5 +10,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    {
+      url: `${siteConfig.url}/projects`,
+      lastModified: new Date(siteConfig.snapshotDate),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    ...featuredProjects.map((project) => ({
+      url: `${siteConfig.url}/projects/${project.slug}`,
+      lastModified: new Date(siteConfig.snapshotDate),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 }
