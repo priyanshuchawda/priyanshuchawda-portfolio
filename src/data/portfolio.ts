@@ -41,7 +41,7 @@ type Lane = {
   detail: string;
 };
 
-const fallbackSiteUrl = "https://thisispriyanshu.xyz";
+const fallbackSiteUrl = "https://priyanshuchawda.is-a.dev";
 
 export const siteConfig = {
   name: "Priyanshu Chawda",
@@ -53,7 +53,7 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL || fallbackSiteUrl,
   github: "https://github.com/priyanshuchawda",
   linkedin: "https://linkedin.com/in/priyanshuchawda",
-  website: "https://thisispriyanshu.xyz",
+  website: fallbackSiteUrl,
   snapshotDate: "2026-03-25",
   snapshotLabel: "March 25, 2026",
   description:
